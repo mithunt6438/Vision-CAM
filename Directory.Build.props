@@ -1,0 +1,17 @@
+<Project>
+  <PropertyGroup>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <LangVersion>latest</LangVersion>
+
+    <Product>Vision CAM</Product>
+    <Title>Vision CAM</Title>
+    <Version>2.1.1</Version>
+    <Authors>MITHUN6438</Authors>
+    <Company>MITHUN6438</Company>
+    <Copyright>Copyright © 2026 MITHUN6438. All rights reserved under GPL-3.0.</Copyright>
+    <Description>Virtual camera with pre-recorded video mode, AI backgrounds &amp; 17 teleport effects — built, owned, and published by MITHUN6438.</Description>
+    <PackageProjectUrl>https://github.com/mithunt6438/Vision-CAM</PackageProjectUrl>
+    <RepositoryUrl>https://github.com/mithunt6438/Vision-CAM</RepositoryUrl>
+  </PropertyGroup>
+</Project>
